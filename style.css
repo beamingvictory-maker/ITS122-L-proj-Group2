@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background-image: url("img/Planets.avif");
+  background-size: cover; 
+  background-repeat: no-repeat;
+}
+
+#bgmap {
+  width: 100vw;   
+  height: auto;
+  opacity: 0;     
+  pointer-events: auto; 
+  position: absolute;
+  top: 0;
+  left: 0;
+}
